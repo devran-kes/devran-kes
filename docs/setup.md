@@ -6,7 +6,7 @@ This repository does not include an automated account-setup script. Keep the pro
 
 The current checkout has repository-local author and OpenPGP signing settings. They are stored in `.git/config`, not in tracked files. The initial commit is signed and was locally validated with `git verify-commit HEAD`. A new clone does not inherit these local settings.
 
-The local initial commit has not been published. `origin/main` now exists as a separate root commit with no common ancestor to local `main`; GitHub's branch does not yet contain this checkout's workspace files. Do not force-push or overwrite the remote commit. Fetch and reconcile both histories before publishing.
+The local and remote roots have been reconciled with a signed merge. `main` tracks `origin/main`, GitHub reports the merge commit as verified, and both histories are preserved.
 
 ## Setting up another checkout
 
